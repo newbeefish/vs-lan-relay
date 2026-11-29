@@ -28,3 +28,10 @@ setup_dbg.exe
 .vscode/
 # 发布产物例外
 !dist/*.exe
+
+# 2.6 构建产物
+v2.6/dist/
+v2.6/**/obj/
+v2.6/**/bin/
+*.part
+_*.pem

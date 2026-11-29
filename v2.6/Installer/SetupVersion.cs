@@ -1,0 +1,6 @@
+using System.Reflection;
+
+[assembly: AssemblyVersion("2.6.6.0")]
+[assembly: AssemblyFileVersion("2.6.6.0")]
+[assembly: AssemblyTitle("VSLanPlayer 联机助手 安装程序")]
+[assembly: AssemblyProduct("VSLanPlayer")]
