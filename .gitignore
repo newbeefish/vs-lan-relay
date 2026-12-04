@@ -35,3 +35,12 @@ v2.6/**/obj/
 v2.6/**/bin/
 *.part
 _*.pem
+
+# 2.9 构建产物与密钥
+v2.9/dist/
+v2.9/**/obj/
+v2.9/**/bin/
+**/secrets.json
+**/_keys/
+*.pyc
+__pycache__/

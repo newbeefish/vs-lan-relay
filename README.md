@@ -153,3 +153,14 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:exe /out:LANDisc
 本项目采用 [GNU General Public License v3.0](LICENSE) 许可协议。
 
 你可以自由使用、修改、分发本项目，但衍生作品必须以相同协议开源。
+---
+
+## 版本目录
+
+| 目录 | 说明 |
+|---|---|
+| `src2/` + `dist/` | V1.x / 2.0~2.3：原始套接字 + LANDiscovery 补丁方案（已弃用，保留参考） |
+| `v2.6/` | 2.6 桥接架构：握手在节点上，节点兼做主服 |
+| **`v2.9/`** | **当前版本**：握手/配对搬到 Cloudflare 控制面，节点只做数据转发与文件分发 |
+
+2.9 的完整说明见 [`v2.9/README.md`](v2.9/README.md)。
